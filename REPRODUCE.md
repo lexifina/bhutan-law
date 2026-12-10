@@ -175,5 +175,5 @@ Every word of law in this repository comes from the official sources above.
 The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
-- none for the legal text.
-- Source punctuation, including prescribed blanks, is preserved.
+- none for the legal text. A model chose the four Acts and wrote Lexifina's code; the dates were read from each Act's own commencement clause.
+- An AI model revised deterministic PDF text-layer extraction and metadata. Source punctuation, including prescribed blanks, is preserved.

@@ -266,7 +266,7 @@ def parse(batch: str) -> None:
             'source line for line, and Acts superseded by a later Act of the same name or repealed by another Act in '
             'the Depository.',
         ],
-        'ai_use': ['Claude Code (Claude Opus 5.5, claude-opus-5-5) wrote bt_acts.py, which selects and checks the Acts. '
+        'ai_use': ['An AI model wrote bt_acts.py, which selects and checks the Acts. '
                    'No model wrote, summarised or transformed legal text: the reader is deterministic code over the PDF '
                    'text layer.'],
         'acts': out,

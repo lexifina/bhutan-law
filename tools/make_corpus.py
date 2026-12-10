@@ -84,7 +84,7 @@ meta = {
                  "retrieved": "2026-10-28", "licence": "Official legislative texts are excluded from copyright by section 7(b) of the Copyright Act of the Kingdom of Bhutan, 2001.",
                  "notes": "English PDFs with a text layer, as enacted; no consolidated text."}],
     "laws": laws, "acts": acts, "applies": [], "decisions": decisions,
-    "ai_use": ["none for the legal text: extract.py, parse.py and dates.py are deterministic code over the cached PDFs (PyMuPDF text layer). A model (Claude Sonnet 5.5, claude-sonnet-5-5) chose the four Acts and wrote make_corpus.py; the dates were read from each Act's own commencement clause."],
+    "ai_use": ["none for the legal text: extract.py, parse.py and dates.py are deterministic code over the cached PDFs (PyMuPDF text layer). A model chose the four Acts and wrote make_corpus.py; the dates were read from each Act's own commencement clause."],
 }
 (HERE / "corpus.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", "utf-8", newline="\n")
 print({a["slug"]: len(a["versions"][0]["units"]) for a in acts})

@@ -80,7 +80,7 @@ Each Act as enacted is credited to the Act itself (`Labour and Employment Act of
 
 See [`LICENSE`](LICENSE). Section 7(b) of the Copyright Act of the Kingdom of Bhutan, 2001 extends no protection to "any official text of a legislative, administrative or legal nature, as well as any official translation thereof"; the texts are copied unaltered apart from layout, with attribution to the Office of the Attorney General. Lexifina's arrangement, commit messages and tools may be reused under CC BY 4.0.
 
-No AI model wrote, translated or corrected legal text, and no model runs when the history is built; the scripts were written by AI models (Claude, and OpenAI Codex for the PDF reading) under Lexifina's direction (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote, translated or corrected legal text, and no model runs when the history is built; the scripts were written by AI models under Lexifina's direction (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 
