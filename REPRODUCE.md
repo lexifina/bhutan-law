@@ -168,13 +168,13 @@ A second build from the same corpus into an empty folder gave identical hashes f
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
+The scripts that read the sources and build this repository were written by an AI model under Lexifina's direction.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
 The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
-- none for the legal text. A model (Claude Sonnet 5.5, claude-sonnet-5-5) chose the four Acts and wrote Lexifina's code; the dates were read from each Act's own commencement clause.
-- Claude Code (Claude Opus 5.5, claude-opus-5-5) wrote Lexifina's code, which selects and checks the Acts. No model wrote, summarised or transformed legal text: the reader is deterministic code over the PDF text layer.
-- OpenAI Codex revised deterministic PDF text-layer extraction and metadata. No model wrote or corrected legal wording or OCR. Source punctuation, including prescribed blanks, is preserved.
+- none for the legal text. A model chose the four Acts and wrote Lexifina's code; the dates were read from each Act's own commencement clause.
+- An AI model wrote Lexifina's code, which selects and checks the Acts. No model wrote, summarised or transformed legal text: the reader is deterministic code over the PDF text layer.
+- An AI model revised deterministic PDF text-layer extraction and metadata. No model wrote or corrected legal wording or OCR. Source punctuation, including prescribed blanks, is preserved.
