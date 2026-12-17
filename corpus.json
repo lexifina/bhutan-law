@@ -15,7 +15,7 @@
  "record_note": "Publisher: Office of the Attorney General of Bhutan.",
  "in_force_trailer": "In-force",
  "citation": {
-  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "file": "(?:act/[0-9]{4}/)?([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
   "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
  }
 }
